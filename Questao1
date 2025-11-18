@@ -1,0 +1,56 @@
+import java.util.Scanner;
+public class PrimeiraQuestao {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner (System.in);
+
+        System.out.println("Digite a 1° do bimestre");
+        double nota1 = scanner.nextDouble();
+
+       System.out.println("Digite a 2° do bimestre");
+        double nota2 = scanner.nextDouble();
+
+        System.out.println("Digite a 3° do bimestre");
+        double nota3 = scanner.nextDouble();
+
+        System.out.println("Digite a 4° do bimestre");
+        double nota4 = scanner.nextDouble();
+
+        System.out.println("Digite a 5° do bimestre");
+        double nota5 = scanner.nextDouble();
+
+        System.out.println("Digite a 6° do bimestre");
+        double nota6 = scanner.nextDouble();
+
+        System.out.println("Digite a 7° do bimestre");
+        double nota7 = scanner.nextDouble();
+
+        System.out.println("Digite a 8° do bimestre");
+        double nota8 = scanner.nextDouble();
+
+        double Bimestre1 = (nota1 + nota2)/2;
+        double Bimestre2 = (nota3 + nota4)/2;
+        double Bimestre3 = (nota5 + nota6)/2;
+        double Bimestre4 = (nota7 + nota8)/2;
+
+        double Semestre1 = (Bimestre1 + Bimestre2)/2;
+        double Semestre2 = (Bimestre3 + Bimestre4)/2;
+
+        double mediaFinal = (Semestre1 + Semestre2) /2;
+
+        System.out.println("------RESULTADO--------");
+        System.out.println("Nota do 1° Bimestre:" + Bimestre1);
+        System.out.println("Nota do 2° Bimestre:" + Bimestre2 );
+        System.out.println("Nota do 1° Semestre:" + Semestre1 );
+        System.out.println("__________________________________");
+        System.out.println("Nota do 3° Bimestre;" + Bimestre3 );
+        System.out.println("Nota do 4° Bimestre:" + Bimestre4 );
+        System.out.println("Nota do 2° Semestre:" + Semestre2 );
+        System.out.println("__________________________________" );
+        System.out.println("O resultado final:" + mediaFinal );
+
+
+
+
+
+    }
+}
